@@ -320,7 +320,7 @@ export default function App() {
             </div>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-12">
-            {portfolioContent[portfolioIndex].map((imgSrc, idx) => (
+            {portfolioContent[portfolioIndex].map((imgSrc) => (
               <div key={imgSrc} className="group relative rounded-xl overflow-hidden shadow-2xl animate-fade-in animate-duration-500">
                 <img className="w-full aspect-[4/3] object-cover group-hover:scale-110 transition-transform duration-700" src={imgSrc} />
                 <div className="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
